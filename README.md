@@ -6,7 +6,7 @@
   <img src="https://github.com/aharwelik/dfir-triage-kit/actions/workflows/ci.yml/badge.svg" alt="CI">
   <img src="https://img.shields.io/badge/bash-3.2%2B-1f6feb" alt="bash 3.2+">
   <img src="https://img.shields.io/badge/PowerShell-7%2B-0078d4" alt="PowerShell 7+">
-  <img src="https://img.shields.io/badge/read--only-✓-22c55e" alt="read-only">
+  <img src="https://img.shields.io/badge/read--only-yes-22c55e" alt="read-only">
   <img src="https://img.shields.io/badge/license-MIT-22c55e" alt="MIT">
 </p>
 
@@ -76,6 +76,6 @@ For **authorized** incident response and forensics only. Read-only by design —
 ## Author
 
 **Anthony Harwelik** — security & AI engineering
-📧 [aharwelik@gmail.com](mailto:aharwelik@gmail.com) · 🐙 [github.com/aharwelik](https://github.com/aharwelik)
+[aharwelik@gmail.com](mailto:aharwelik@gmail.com) · [github.com/aharwelik](https://github.com/aharwelik)
 
 <sub>© 2026 Anthony Harwelik · MIT License · Reads everything, changes nothing.</sub>
