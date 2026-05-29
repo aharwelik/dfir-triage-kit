@@ -1,0 +1,14 @@
+# triage output / case folders
+triage-*/
+case-*/
+*.csv
+matches.json
+persistence.json
+timeline.*
+
+# os / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
